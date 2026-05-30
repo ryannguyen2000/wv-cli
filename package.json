@@ -1,0 +1,29 @@
+{
+  "name": "mini-app-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "mini-app": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "latest",
+    "chokidar": "latest",
+    "commander": "latest",
+    "picocolors": "latest",
+    "prompts": "latest",
+    "sirv": "latest",
+    "vite": "latest",
+    "ws": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/prompts": "latest",
+    "@types/ws": "latest",
+    "tsup": "latest",
+    "typescript": "latest"
+  }
+}
