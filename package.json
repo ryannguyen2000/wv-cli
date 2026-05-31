@@ -1,9 +1,18 @@
 {
   "name": "mini-app-cli",
   "version": "1.0.0",
+  "description": "WEBVIEW CLI",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
   "type": "module",
   "bin": {
     "mini-app": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "registry": "http://localhost:4873/"
   },
   "scripts": {
     "build": "tsup",
